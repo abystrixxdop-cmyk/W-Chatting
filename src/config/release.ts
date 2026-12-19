@@ -19,28 +19,24 @@ export interface ReleaseConfig {
   screenshots: ScreenshotSlot[];
 }
 
-const DEFAULT_APK_URL =
-  'https://github.com/abystrixxdop-cmyk/W-Chatting-download/releases/download/1.0.0/W.Chatting.apk';
-const DEFAULT_SHA256 =
-  '8d2523970f09dbb26df18a54f25bf5600306017e45847063d742de7e89fe0279';
+const OFFICIAL_APK_URL =
+  'https://github.com/abystrixxdop-cmyk/W-Chatting/releases/download/1.0.2/W.Chatting.apk';
+const OFFICIAL_SHA256 =
+  '692aa3c3efaf8f3bcde70d8ef5385d7f99e46c3d3a40b1ce061a422a0ae1c17a';
 
-const rawApkUrl = (import.meta.env.VITE_APK_DOWNLOAD_URL ?? '').trim() || DEFAULT_APK_URL;
-const rawApkSize = (import.meta.env.VITE_APK_FILE_SIZE ?? '').trim() || '68.6 MB';
-const rawVersion = (import.meta.env.VITE_APP_VERSION ?? '').trim() || '1.0.0';
 const rawReleaseDate = (import.meta.env.VITE_RELEASE_DATE ?? '').trim() || 'December 2026';
 const rawMinAndroid = (import.meta.env.VITE_MIN_ANDROID ?? '').trim() || 'Android 8.0+';
-const rawSha256 = (import.meta.env.VITE_APK_SHA256 ?? '').trim() || DEFAULT_SHA256;
 
 export const RELEASE_CONFIG: ReleaseConfig = {
   appName: 'W Chatting',
   tagline: 'Fast, private messaging built natively for Android.',
-  apkDownloadUrl: rawApkUrl,
+  apkDownloadUrl: OFFICIAL_APK_URL,
   apkFileName: 'W-Chatting.apk',
-  appVersion: rawVersion,
-  apkFileSize: rawApkSize,
+  appVersion: '1.0.2',
+  apkFileSize: '69.0 MB',
   releaseDate: rawReleaseDate,
   minAndroid: rawMinAndroid,
-  sha256Checksum: rawSha256,
+  sha256Checksum: OFFICIAL_SHA256,
   screenshots: [
     {
       id: 'conversations',

@@ -63,7 +63,7 @@ export const INSTALL_STEPS: InstallStep[] = [
     step: 1,
     title: 'Download W-Chatting.apk',
     instruction:
-      'Tap "Download for Android" above and wait for the official v1.0.0 APK package to finish saving to your phone.',
+      'Tap "Download for Android" above and wait for the official v1.0.2 APK package to finish saving to your phone.',
     androidTip: 'Wait until the browser download progress reaches 100% before opening.',
   },
   {
@@ -85,7 +85,7 @@ export const INSTALL_STEPS: InstallStep[] = [
     title: 'Tap Install and open W Chatting',
     instruction:
       'Tap "Install" to complete setup. Once finished, tap "Open" to launch W Chatting from your app drawer.',
-    androidTip: 'You can delete the installer .apk file afterward to free up 68.6 MB of space.',
+    androidTip: 'You can delete the installer .apk file afterward to free up 69.0 MB of space.',
   },
 ];
 
@@ -113,7 +113,7 @@ export const FAQ_ITEMS: FaqEntry[] = [
     id: 'android-versions',
     question: 'Which Android devices and OS versions are supported?',
     answer:
-      'W Chatting v1.0.0 supports Android smartphones and tablets running Android 8.0 or newer. Keep at least 150 MB of free storage available before installing.',
+      'W Chatting v1.0.2 supports Android smartphones and tablets running Android 8.0 or newer. Keep at least 150 MB of free storage available before installing.',
   },
   {
     id: 'updating-app',

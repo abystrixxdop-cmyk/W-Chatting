@@ -74,7 +74,7 @@ function AppBottomNav({active}: {active: 'chats' | 'groups' | 'calls' | 'setting
 function ChatsScreenPreview() {
   const rows = [
     {initials: 'AM', name: 'Aarav Mehta', msg: 'Sent the build notes for review', time: '09:38', unread: '2'},
-    {initials: 'DS', name: 'Design Sync', msg: 'You: Pushing v1.0.0 update today', time: '09:14', unread: ''},
+    {initials: 'DS', name: 'Design Sync', msg: 'You: Pushing v1.0.2 update today', time: '09:14', unread: ''},
     {initials: 'RK', name: 'Riya Kapoor', msg: 'Call me once you are free', time: 'Yesterday', unread: '1'},
     {initials: 'KT', name: 'Karan Tiwari', msg: 'Looks super clean on dark mode', time: 'Yesterday', unread: ''},
     {initials: 'PR', name: 'Product Group', msg: '5 new messages in thread', time: 'Mon', unread: ''},
